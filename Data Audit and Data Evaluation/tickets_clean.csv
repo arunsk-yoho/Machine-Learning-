@@ -1,0 +1,40 @@
+text,category
+my invoice amount is incorrect,Billing
+payment was deducted twice,Billing
+billing ticket details unavailable reference 2,Billing
+my monthly subscription charge is high,Billing
+unable to download my payment receipt,Billing
+wrong amount charged on my card,Billing
+i want to cancel my paid subscription,Billing
+my invoice contains extra charges,Billing
+billing ticket details unavailable reference 8,Billing
+payment transaction failed but money deducted,Billing
+need help with billing statement,Billing
+my credit card payment is pending,Billing
+unexpected charge on my account invoice,Billing
+application crashes when i open it,Technical
+website is loading very slowly,Technical
+technical ticket details unavailable reference 15,Technical
+getting an error while uploading files,Technical
+software installation is failing,Technical
+the application shows a blank screen,Technical
+internet connection error in the application,Technical
+page is not responding after login,Technical
+api request returns server error,Technical
+unable to download the application,Technical
+system performance is very slow,Technical
+technical ticket details unavailable reference 24,Technical
+application keeps freezing during use,Technical
+i forgot my account password,Account
+unable to log into my account,Account
+please update my registered email address,Account
+my account has been locked,Account
+i want to change my profile details,Account
+unable to verify my account,Account
+account ticket details unavailable reference 32,Account
+my username is not being accepted,Account
+please deactivate my account,Account
+i cannot access my user profile,Account
+need to change my registered phone number,Account
+account verification code is not received,Account
+billing ticket details unavailable reference 40,Billing

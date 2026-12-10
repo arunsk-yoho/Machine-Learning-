@@ -1,0 +1,47 @@
+text,category
+My invoice amount is incorrect,Billing
+Payment was deducted twice,billing
+,BILLING
+My monthly subscription charge is high,Billing
+Unable to download my payment receipt,billing
+Wrong amount charged on my card,BILLING
+I want to cancel my paid subscription,Billing
+My invoice contains extra charges,billing
+,BILLING
+Payment transaction failed but money deducted,Billing
+Need help with billing statement,billing
+My credit card payment is pending,BILLING
+Unexpected charge on my account invoice,Billing
+Application crashes when I open it,Technical
+Website is loading very slowly,technical
+,TECHNICAL
+Getting an error while uploading files,Technical
+Software installation is failing,technical
+The application shows a blank screen,TECHNICAL
+Internet connection error in the application,Technical
+Page is not responding after login,technical
+API request returns server error,TECHNICAL
+Unable to download the application,Technical
+System performance is very slow,technical
+,TECHNICAL
+Application keeps freezing during use,Technical
+I forgot my account password,Account
+Unable to log into my account,account
+Please update my registered email address,ACCOUNT
+My account has been locked,Account
+I want to change my profile details,account
+Unable to verify my account,ACCOUNT
+,Account
+My username is not being accepted,account
+Please deactivate my account,ACCOUNT
+I cannot access my user profile,Account
+Need to change my registered phone number,account
+Account verification code is not received,ACCOUNT
+My invoice amount is incorrect,Billing
+Payment was deducted twice,billing
+,BILLING
+My monthly subscription charge is high,Billing
+Unable to download my payment receipt,billing
+Wrong amount charged on my card,BILLING
+I want to cancel my paid subscription,Billing
+My invoice contains extra charges,billing
