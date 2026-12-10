@@ -1,0 +1,45 @@
+
+==================================================
+Problem: GST calculation on invoices
+Input Type: Invoice amount, GST rate, item details
+Output Type: GST amount and final invoice total
+Constraints: High accuracy, low latency, explainability
+Tool Choice: Python rule-based calculation
+Human Review: Review exceptions and unusual invoices
+AI Should NOT Be Used: Do not use generative AI for tax calculations
+
+==================================================
+Problem: Current leave balance of an employee
+Input Type: Employee ID, leave records, approved leave
+Output Type: Available leave balance
+Constraints: Real-time data, accuracy, privacy
+Tool Choice: SQL database + Python
+Human Review: HR reviews disputed leave records
+AI Should NOT Be Used: Do not use AI to decide employee leave entitlement
+
+==================================================
+Problem: Ranking resumes for a role
+Input Type: Resume text, job description, skills
+Output Type: Candidate relevance ranking
+Constraints: Fairness, explainability, privacy
+Tool Choice: NLP + skill matching
+Human Review: Recruiter must review every shortlist and rejection
+AI Should NOT Be Used: Do not allow AI to make final hiring decisions
+
+==================================================
+Problem: Answering questions from a 60-page contract
+Input Type: PDF contract and user questions
+Output Type: Answers with page references and citations
+Constraints: Accuracy, confidentiality, explainability
+Tool Choice: RAG (Retrieval-Augmented Generation) + LLM
+Human Review: Legal expert reviews important answers
+AI Should NOT Be Used: Do not use AI as the final legal decision-maker
+
+==================================================
+Problem: Forecasting next month's sales
+Input Type: Historical sales, dates, products, seasonal data
+Output Type: Next month's sales prediction
+Constraints: Prediction accuracy, cost, explainability
+Tool Choice: Time-series forecasting model
+Human Review: Sales manager reviews forecasts before business decisions
+AI Should NOT Be Used: Do not rely on AI predictions as guaranteed revenue
